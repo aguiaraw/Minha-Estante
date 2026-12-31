@@ -1,0 +1,30 @@
+COMO COLOCAR NO AR DE GRAÇA (GitHub Pages)
+
+ANTES: abra o seu site ANTIGO, vá em "Importar e salvar" > "Baixar backup".
+Esse arquivo leva suas capas, notas e anotações para o site novo.
+
+1. Crie uma conta em github.com.
+2. Crie um repositório PÚBLICO (botão New). Exemplo de nome: biblioteca.
+3. Na página do repositório: "Add file" > "Upload files". Arraste TODOS os
+   arquivos desta pasta (extraia o zip antes) e clique em "Commit changes".
+4. Settings > Pages > Source: "Deploy from a branch" > Branch: main, pasta /(root) > Save.
+5. Em alguns minutos o endereço aparece ali: https://SEUUSUARIO.github.io/biblioteca/
+
+LIGAR O SALVAMENTO ONLINE
+1. No GitHub: foto do perfil > Settings > Developer settings >
+   Personal access tokens > Fine-grained tokens > Generate new token.
+2. Repository access: "Only select repositories" > escolha o repositório.
+3. Permissions: Contents > "Read and write". Gere e copie o token.
+4. No seu site: aba "Conectar" > usuário, repositório e token > Conectar.
+5. Depois: aba "Importar e salvar" > "Restaurar backup" > escolha o arquivo do site antigo.
+   Aguarde aparecer "Tudo salvo online." antes de fechar (com muitas capas, demora alguns minutos).
+
+Repita só o "Conectar" no celular ou em outro computador.
+
+IMPORTANTE
+- O token é como uma senha: não envie a ninguém. Ao expirar, gere outro e conecte de novo.
+- O repositório é público: livros, avaliações, anotações e fotos podem ser vistos por qualquer pessoa.
+- Sem o token, o visitante só lê. Ele pode levar uns minutos para ver mudanças recentes.
+- Os dados ficam no ramo "dados" do repositório (criado sozinho), arquivo biblioteca.json.
+- Para mudar o código do site no futuro, envie o novo index.html pelo "Upload files".
+  Seus dados não são apagados.
